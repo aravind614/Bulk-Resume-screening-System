@@ -1,23 +1,14 @@
-# Environment variables
 .env
 .env.*
 !.env.example
 
-# Google credentials
 credentials.json
 token.json
 
-# Python cache
 __pycache__/
 *.py[cod]
 
-# Virtual environments
 .venv/
 venv/
 
-# IDE
-.idea/
-.vscode/
-
-# OS files
 .DS_Store
